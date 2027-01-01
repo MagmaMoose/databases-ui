@@ -22,7 +22,7 @@ databases-ui = "databases_ui.__main__:main"
 dev = ["pytest>=8", "pytest-cov>=6"]
 
 [build-system]
-requires = ["uv_build>=0.11,<0.13"]
+requires = ["uv_build>=0.11,<0.15"]
 build-backend = "uv_build"
 
 [tool.pytest.ini_options]
